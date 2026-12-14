@@ -1,0 +1,14 @@
+{
+  "name": "@tokenlane/pi-provider",
+  "version": "0.1.0",
+  "description": "Use Tokenlane business workspaces in Pi with live model discovery, reasoning levels and optional routing preferences.",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension", "tokenlane"],
+  "files": ["index.js", "README.md"],
+  "pi": { "extensions": ["./index.js"] },
+  "repository": {"type":"git","url":"git+https://github.com/dpa-plus/pi-provider.git"},
+  "homepage": "https://github.com/dpa-plus/pi-provider#readme",
+  "publishConfig": {"access":"public"},
+  "license": "UNLICENSED",
+  "scripts": {"test":"node --test"}
+}
